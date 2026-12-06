@@ -26,6 +26,7 @@ export default defineConfig({ extends: [house], env: house.env, ignorePatterns: 
 2. Run `tsc`: `unicorn/prefer-set-has` turns an array into a Set but keeps the `T[]` annotation. Retype it by hand.
 3. Turn every rule that still has hits off in the project config, one line each: `'rule': 'off', // temp: <count>`. Clear them one rule at a time.
 4. Add the `--fix` commit's full SHA to `.git-blame-ignore-revs` and run `git config blame.ignoreRevsFile .git-blame-ignore-revs`.
+5. When a promise rule flags a callback, check what the caller does with its return value (`.catch`, `await`) before adding `void`; widen the callback's return type to `unknown` instead.
 
 **NestJS, TypeORM or anything with `emitDecoratorMetadata`:** set `'typescript/consistent-type-imports': 'off'` before `--fix`. Its fixer turns class imports used only as constructor parameter types into `import type`, which removes the runtime reference dependency injection reads.
 
