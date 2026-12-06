@@ -34,5 +34,5 @@ Without a formatter, the fixers leave some glued output (`{return (` ... `)}`). 
 
 ## Bumping the preset
 
-1. Change the pinned `@cloudflare/oxlint-config` version, commit, and tag a new version. Never move a published tag.
+1. Dependabot (`.github/dependabot.yml`) opens a PR once a month when a new `@cloudflare/oxlint-config` is out. Merge it (or change the pinned version yourself), then tag a new version. Never move a published tag.
 2. In each project, change `#vX.Y.Z` and run `npx oxlint .`. New hits become `// temp` lines.
