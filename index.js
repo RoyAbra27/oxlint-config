@@ -1,5 +1,5 @@
-// The shared base: the Cloudflare preset, pinned to an exact version in package.json so an
-// upstream release never changes a project's lint result until this package bumps it.
+// The shared base: the Cloudflare preset, pinned to an exact version in package.json, so a preset
+// release reaches a project only through a bump here. oxlint itself and the preset's JS plugins still float in ranges.
 // Use in a project's oxlint.config.ts:
 //   import house from '@royabra27/oxlint-config' // or '@royabra27/oxlint-config/hono'
 //   export default defineConfig({ extends: [house], env: house.env, ignorePatterns: house.ignorePatterns })

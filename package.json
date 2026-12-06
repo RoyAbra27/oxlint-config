@@ -14,6 +14,13 @@
   },
   "peerDependencies": {
     "oxlint": "^1.96.0",
-    "tsrs": ">=7.1.0-rc.1"
+    "tsrs": "^7.1.0-rc.1"
+  },
+  "peerDependenciesMeta": {
+    "oxlint": { "optional": true },
+    "tsrs": { "optional": true }
+  },
+  "engines": {
+    "node": "^22.18.0 || >=24.0.0"
   }
 }
